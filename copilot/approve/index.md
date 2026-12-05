@@ -16,4 +16,4 @@ The Copilot prepares; you approve. Nothing runs before that.
 
 At Operate and Console, every action needs a person. At Agent, the Copilot may
 run approved command classes without a per-action click — the classes are
-yours to define. See [Approvals](/access/approvals/).
+yours to define. See [Approvals](../../access/approvals/).

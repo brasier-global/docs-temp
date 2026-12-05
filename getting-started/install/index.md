@@ -28,6 +28,6 @@ sudo systemctl status brasier
 
 Installed but not connected, the Runtime runs in local mode: it collects and
 serves a local dashboard, and nothing leaves the machine. See
-[Local mode](/runtime/local-mode/).
+[Local mode](../../runtime/local-mode/).
 
 > Pin the version in productionFor fleets, install a pinned version rather than the moving latest. The install script accepts --version. Upgrades are described in Upgrading.

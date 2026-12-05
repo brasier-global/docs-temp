@@ -27,4 +27,4 @@ different" always has an answer on screen.
 ## Audit
 
 Changes at any level are recorded with the actor, the before and after, and
-the time. See [Audit log](/cloud/audit-log/).
+the time. See [Audit log](../../cloud/audit-log/).

@@ -13,4 +13,4 @@ What the Copilot will not do, and where it stops.
 ## Rate and cost
 
 Cross-server analysis and longer conversations are Command-plan features. See
-[Plans](/plans/plans/).
+[Plans](../../plans/plans/).

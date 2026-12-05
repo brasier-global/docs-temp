@@ -18,7 +18,7 @@ outages, and all of them precede one.
 
 ## How jams differ from misses
 
-A jam is a resource under pressure. A [miss](/concepts/misses/) is
+A jam is a resource under pressure. A [miss](../../concepts/misses/) is
 something that should have happened and did not. Jams usually precede misses;
 that ordering is what makes them useful.
 

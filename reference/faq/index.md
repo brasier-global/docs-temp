@@ -15,7 +15,7 @@ brasier preview --payload to see the exact bytes.
 ### Can I run it without the cloud?
 
 Yes. Local mode is free and transmits nothing. See
-[Local mode](/runtime/local-mode/).
+[Local mode](../../runtime/local-mode/).
 
 ### What happens if Brasier is down?
 

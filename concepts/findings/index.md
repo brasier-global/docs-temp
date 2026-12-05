@@ -17,6 +17,6 @@ ReceiptIf acted on, what changed and how to undo it.
 
 ## Findings are not incidents
 
-A finding is a potential problem. An [incident](/concepts/incidents/)
+A finding is a potential problem. An [incident](../../concepts/incidents/)
 is a confirmed one with a timeline. Not every finding becomes an incident, and
 that is the point: most are fixed before they do.

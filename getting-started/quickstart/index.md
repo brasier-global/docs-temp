@@ -36,7 +36,7 @@ The server now belongs to the project you chose, at the access level you set.
 
 Within about a minute the dashboard shows health, resources, services, open
 ports and recent changes. If nothing arrives, see
-[Connectivity](/troubleshooting/connectivity/).
+[Connectivity](../../troubleshooting/connectivity/).
 
 ## What you have now
 

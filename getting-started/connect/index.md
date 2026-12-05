@@ -20,7 +20,7 @@ level. The Runtime receives its credentials and starts reporting.
 
 sudo brasier login --token $BRASIER_TOKEN
 
-Create the token under [Tokens](/cloud/tokens/). Treat it as a
+Create the token under [Tokens](../../cloud/tokens/). Treat it as a
 secret: it can enrol servers into its project.
 
 > One project per serverA server cannot be in two projects. To move it, disconnect and connect again; history stays with the old project unless you export it first.

@@ -30,10 +30,10 @@ PillarPromiseWhat it covers
 ## Where to start
 
 If you have a server and five minutes, go to the
-[quickstart](/getting-started/quickstart/). If you want to understand
+[quickstart](../../getting-started/quickstart/). If you want to understand
 the vocabulary first — health, jams, misses, findings, incidents — read
-[Concepts](/concepts/health/). If you are evaluating Brasier rather
-than installing it, [Plans](/plans/plans/) lists what each tier
+[Concepts](../../concepts/health/). If you are evaluating Brasier rather
+than installing it, [Plans](../../plans/plans/) lists what each tier
 includes.
 
 > Nothing changes by accidentThe Runtime is read-only by default. Every change needs your approval, leaves a record, and can be undone for seven days. You can also preview exactly what would leave your server before you connect it at all.
